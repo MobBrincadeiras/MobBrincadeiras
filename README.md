@@ -23,5 +23,6 @@ Although I plan to pursue a degree in Nursing in the future, a childhood dream o
 ### Socials
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/m0b_s2) 
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:igorm.telles1@gmail.com) 
 
 
